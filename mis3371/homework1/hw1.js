@@ -2,7 +2,7 @@
 Program name: hw1.js
 Author: Ranya Taha
 Date created: 01/25/2026
-Date last edited: 2/16/2026
+Date last edited: 2/27/2026
 Version: 1.0
 Description: JavaScript for Patient registration form
 */
